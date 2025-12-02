@@ -1,0 +1,5 @@
+requests
+pystyle
+colorama
+fake_useragent
+datetime
